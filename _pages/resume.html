@@ -1,0 +1,148 @@
+---
+layout: page
+permalink: /resume/
+title: resume
+nav: true
+nav_order: 5
+description: Three roles I hold at the same time. Click one to see what I do there.
+_styles: >
+  .roles { margin-top: 1.5rem; }
+  .role { position: relative; overflow: hidden; interpolate-size: allow-keywords; border: 1px solid var(--global-divider-color); border-radius: 10px; margin-bottom: 1rem; background: var(--global-card-bg-color); transition: border-color 0.2s ease, transform 0.25s ease, box-shadow 0.25s ease; animation: role-in 0.55s ease backwards; }
+  .role:nth-child(2) { animation-delay: 0.1s; }
+  .role:nth-child(3) { animation-delay: 0.2s; }
+  .role:hover, .role[open] { border-color: var(--global-theme-color); }
+  .role:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14); }
+  .role::before { content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 4px; background: var(--global-theme-color); transform: scaleY(0); transform-origin: top; transition: transform 0.4s ease; }
+  .role[open]::before { transform: scaleY(1); }
+  .role summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.25rem; }
+  .role summary::-webkit-details-marker { display: none; }
+  .role summary:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 2px; border-radius: 10px; }
+  .role-name { display: block; font-size: 1.35rem; font-weight: 500; color: var(--global-text-color); }
+  .role-org { display: block; font-size: 0.95rem; color: var(--global-theme-color); }
+  .role-line { display: block; margin-top: 0.15rem; font-size: 0.95rem; color: var(--global-text-color-light); }
+  .role-icon { position: relative; flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%; border: 1px solid var(--global-divider-color); transition: transform 0.25s ease, background-color 0.2s ease, border-color 0.2s ease; }
+  .role-icon::before, .role-icon::after { content: ''; position: absolute; top: 50%; left: 50%; width: 0.75rem; height: 2px; margin: -1px 0 0 -0.375rem; background: var(--global-text-color); transition: transform 0.25s ease; }
+  .role-icon::after { transform: rotate(90deg); }
+  .role[open] .role-icon { transform: rotate(180deg); background: var(--global-theme-color); border-color: var(--global-theme-color); }
+  .role[open] .role-icon::before, .role[open] .role-icon::after { background: #fff; }
+  .role[open] .role-icon::after { transform: rotate(0deg); }
+  .role summary:hover .role-icon { transform: rotate(90deg); border-color: var(--global-theme-color); }
+  .role[open] summary:hover .role-icon { transform: rotate(180deg) scale(1.08); }
+  .role summary:active .role-icon { transform: scale(0.88); }
+  .role-body { padding: 0 1.25rem 1.1rem; animation: role-open 0.3s ease; }
+  .role-body ul { margin: 0 0 0.6rem; padding-left: 1.1rem; }
+  .role-body li { margin: 0.35rem 0; color: var(--global-text-color); }
+  .role::details-content { height: 0; overflow: clip; transition: height 0.4s ease, content-visibility 0.4s allow-discrete; }
+  .role[open]::details-content { height: auto; }
+  .role[open] .role-body li { animation: li-in 0.45s ease backwards; }
+  .role[open] .role-body li:nth-child(2) { animation-delay: 0.08s; }
+  .role[open] .role-body li:nth-child(3) { animation-delay: 0.16s; }
+  .role[open] .role-body li:nth-child(4) { animation-delay: 0.24s; }
+  .count { font-weight: 500; color: var(--global-theme-color); font-variant-numeric: tabular-nums; }
+  .role-links { margin: 0; font-size: 0.9rem; }
+  .resume-actions { margin-top: 1.5rem; }
+  .resume-actions .btn { margin: 0; padding: 0.45rem 1.1rem; font-size: 0.95rem; text-transform: none; color: var(--global-theme-color); background: transparent; border: 1px solid var(--global-theme-color); border-radius: 999px; box-shadow: none; }
+  .resume-actions .btn:hover { color: #fff; background: var(--global-theme-color); }
+  @keyframes role-open { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+  @keyframes role-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  @keyframes li-in { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .role, .role::before, .role-icon, .role-icon::before, .role-icon::after, .role::details-content { transition: none; } .role, .role-body, .role[open] .role-body li { animation: none; } .role:hover, .role summary:hover .role-icon, .role[open] summary:hover .role-icon { transform: none; } }
+---
+
+<!--
+  Each role is a native <details> element: closed by default, opens on click,
+  works without JavaScript, and is keyboard accessible. The shared name
+  attribute makes them an exclusive accordion, so opening one closes the others.
+  Every claim here must be confirmed in the resume repo's resume/master-resume.md.
+-->
+<div class="roles">
+  <details class="role" name="roles">
+    <summary>
+      <span>
+        <span class="role-name">Researcher</span>
+        <span class="role-org">MBZUAI, BioMedIA Lab &middot; since 2024</span>
+        <span class="role-line">Foundation models for echocardiography.</span>
+      </span>
+      <span class="role-icon" aria-hidden="true"></span>
+    </summary>
+    <div class="role-body">
+      <ul>
+        <li>Pretraining EchoVision, an echocardiography foundation model, on <span class="count" data-count="4">4</span> million videos across <span class="count" data-count="64" data-suffix="+">64+</span> GPUs.</li>
+        <li>First author of CardioBench, accepted at IJCAI-ECAI 2026.</li>
+        <li>Co-organized the HECKTOR 2025 challenge at MICCAI, and leading <span class="count" data-count="4">4</span> interns in FLARE 2026.</li>
+        <li>Gave a foundation-models tutorial at the MICCAI Winter School.</li>
+      </ul>
+      <p class="role-links"><a href="/projects/cardiobench/">CardioBench</a> &middot; <a href="/publications/">Publications</a></p>
+    </div>
+  </details>
+
+  <details class="role" name="roles">
+    <summary>
+      <span>
+        <span class="role-name">Engineer</span>
+        <span class="role-org">Labib AI &middot; since 2025</span>
+        <span class="role-line">Applied AI for hospitals and government.</span>
+      </span>
+      <span class="role-icon" aria-hidden="true"></span>
+    </summary>
+    <div class="role-body">
+      <ul>
+        <li>Built Smart Surgery, a working operating-room prototype, in six weeks. Medical professionals submitted it for a Ministry of Health grant.</li>
+        <li>Designed the architecture of an on-prem AI agent platform with human approval gates.</li>
+        <li>Benchmark AI models on edge devices for real-time inference.</li>
+        <li>Scope public-sector projects from site survey to technical proposal.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="role" name="roles">
+    <summary>
+      <span>
+        <span class="role-name">Founder</span>
+        <span class="role-org">Koralyze AI &middot; since 2023</span>
+        <span class="role-line">Football analytics from broadcast video.</span>
+      </span>
+      <span class="role-icon" aria-hidden="true"></span>
+    </summary>
+    <div class="role-body">
+      <ul>
+        <li>Co-founded a startup that turns broadcast football video into player tracking and match data.</li>
+        <li>Lead the computer vision and data-science work.</li>
+        <li>Co-delivered an AI in sports workshop with the UAE Sports Science &amp; Sports Medicine Center, rated <span class="count" data-count="4.6" data-decimals="1" data-suffix="/5">4.6/5</span> by attendees.</li>
+        <li>Showcased the product at GITEX Expand North Star 2023.</li>
+      </ul>
+      <p class="role-links"><a href="/projects/koralyze/">Koralyze project page</a> &middot; <a href="https://koralyze.com/" target="_blank" rel="noopener">koralyze.com</a></p>
+    </div>
+  </details>
+</div>
+
+<p class="resume-actions">
+  <a class="btn btn-sm z-depth-0" role="button" href="/assets/pdf/Ahmed_Aly_resume.pdf" target="_blank" rel="noopener">Download PDF</a>
+</p>
+
+<script>
+  // Count numbers up each time a role opens. The HTML already holds the final
+  // values, so without JavaScript (or with reduced motion) nothing changes.
+  (function () {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    function countUp(el) {
+      var target = parseFloat(el.getAttribute('data-count'));
+      var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+      var suffix = el.getAttribute('data-suffix') || '';
+      var start = null;
+      function frame(now) {
+        if (start === null) start = now;
+        var p = Math.min(1, (now - start) / 900);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = (target * eased).toFixed(decimals) + suffix;
+        if (p < 1) window.requestAnimationFrame(frame);
+      }
+      window.requestAnimationFrame(frame);
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('.role'), function (role) {
+      role.addEventListener('toggle', function () {
+        if (role.open) Array.prototype.forEach.call(role.querySelectorAll('.count'), countUp);
+      });
+    });
+  })();
+</script>

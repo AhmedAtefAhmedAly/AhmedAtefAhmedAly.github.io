@@ -27,7 +27,7 @@
       "summary": "AI solutions for enterprise proposals and on-device deployment",
       "highlights": [
         "Designed AI solutions for government and enterprise proposals: visitor analytics, predictive maintenance, and multi-entity inspection ecosystems.",
-        "Benchmarked multi-model edge AI workloads (multi-stream YOLOv8, LLMs, VLMs, Whisper) on Qualcomm Dragonwing IQ-9075 for on-device deployment.",
+        "Benchmarked multi-model edge AI workloads (multi-stream YOLOv8, LLMs, VLMs, Whisper) on edge devices for on-device deployment.",
         "Engineered a real-time surgical room understanding pipeline integrating Whisper-3, Qwen-2.5, and HRNet, demoed to healthcare professionals via a Django web application."
       ]
     },

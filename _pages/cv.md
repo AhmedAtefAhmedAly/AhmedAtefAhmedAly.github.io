@@ -1,8 +1,8 @@
 ---
 layout: cv
-permalink: /resume/
+permalink: /resume/classic/
 title: resume
-nav: true
+nav: false
 nav_order: 5
 cv_pdf: assets/pdf/resume.pdf # you can also use external links here
 description: My resume, last updated July 2026.
