@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-resume",
           title: "resume",
-          description: "My resume, last updated July 2026.",
+          description: "Three roles I hold at the same time. Click one to see what I do there.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/resume/";
