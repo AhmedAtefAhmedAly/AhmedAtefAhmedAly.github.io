@@ -3,6 +3,7 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
+title_suffix: Computer Vision and Medical AI, MBZUAI # appended to the <title> tag only (not the navbar), disambiguates a common name in search results
 first_name: Ahmed
 middle_name: 
 last_name: Aly

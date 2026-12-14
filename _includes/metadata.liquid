@@ -37,6 +37,7 @@
   {% else %}
     {{ title }}
   {% endif %}
+  {%- if site.title_suffix %} | {{ site.title_suffix }}{% endif -%}
 </title>
 <meta name="author" content="{{ author_name }}">
 <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
