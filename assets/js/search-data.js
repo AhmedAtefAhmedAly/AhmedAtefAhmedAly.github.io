@@ -60,11 +60,25 @@ ninja.data = [{
           window.open("mailto:%61%68%6D%65%64.%61%6C%79@%6D%62%7A%75%61%69.%61%63.%61%65", "_blank");
         },
       },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/AhmedAtefAhmedAly", "_blank");
+        },
+      },{
         id: 'social-linkedin',
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
           window.open("https://www.linkedin.com/in/ahmedatefahmedaly", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0009-0000-1133-2463", "_blank");
         },
       },{
         id: 'social-scholar',
