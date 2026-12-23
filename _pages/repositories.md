@@ -11,7 +11,7 @@ nav_order: 4
 
 ## GitHub users
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+<div class="repositories repo-grid">
   {% for user in site.data.repositories.github_users %}
     {% include repository/repo_user.liquid username=user %}
   {% endfor %}
@@ -21,9 +21,13 @@ nav_order: 4
 
 ## GitHub Repositories
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+<div class="repositories repo-grid">
   {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
+    {% if repo.repo %}
+      {% include repository/repo.liquid repository=repo.repo description=repo.description language=repo.language %}
+    {% else %}
+      {% include repository/repo.liquid repository=repo %}
+    {% endif %}
   {% endfor %}
 </div>
 {% endif %}

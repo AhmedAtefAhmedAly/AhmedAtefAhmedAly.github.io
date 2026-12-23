@@ -3,6 +3,20 @@ github_users:
 
 repo_description_lines_max: 2
 
+# Each entry is either "owner/name" or a map with repo, description and language.
 github_repos:
-  - BioMedIA-MBZUAI/CardioBench
-  - Malak-Mansour/Language-In-RobNav
+  - repo: BioMedIA-MBZUAI/EchoAlign
+    description: Echocardiography foundation model with multilevel report alignment.
+    language: Python
+  - repo: ahmedatefahmedaly/echo-wsp
+    description: Frontier LLMs read, repair and write the weights of echocardiography foundation models.
+    language: Python
+  - repo: ahmedatefahmedaly/CubeEval
+    description: Interactive benchmark for visual and spatial reasoning in language models, built on the 3x3 Rubik's cube.
+    language: Python
+  - repo: BioMedIA-MBZUAI/CardioBench
+    description: Benchmark for echocardiography foundation models across 9 tasks and 8 public datasets (IJCAI-ECAI 2026).
+    language: Python
+  - repo: Malak-Mansour/Language-In-RobNav
+    description: Multilingual evaluation of language models for robotic navigation and planning (LM4Plan @ AAAI 2025).
+    language: Python

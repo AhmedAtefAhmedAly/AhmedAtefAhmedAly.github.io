@@ -31,7 +31,7 @@
   {% assign max_lines = 2 %}
 {% endif %}
 
-<div class="repo p-2 text-center repo-card">
+<div class="repo repo-card">
   <a href="https://github.com/{{ include.repository }}" class="repo-card-link" target="_blank" rel="noopener noreferrer">
     <img
       src="{{ '/assets/img/github-sign.png' | relative_url }}"
@@ -42,6 +42,12 @@
       <div class="repo-card-title">{{ repo_url[1] }}</div>
       {% if show_owner %}
         <div class="repo-card-subtitle">{{ repo_url[0] }}</div>
+      {% endif %}
+      {% if include.description %}
+        <div class="repo-card-description" style="-webkit-line-clamp: {{ max_lines }};">{{ include.description }}</div>
+      {% endif %}
+      {% if include.language %}
+        <div class="repo-card-language"><span class="repo-card-language-dot"></span>{{ include.language }}</div>
       {% endif %}
     </div>
   </a>
