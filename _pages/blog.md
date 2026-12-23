@@ -3,8 +3,8 @@ layout: page
 permalink: /blog/
 title: blog
 description: A simple reverse‑chronological list of posts.
-nav: true
-nav_order: 5
+nav: false
+nav_order: 1
 ---
 
 <div class="post">
