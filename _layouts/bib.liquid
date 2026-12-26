@@ -48,13 +48,10 @@
   <!-- Entry bib key -->
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
-    {% assign primary_link = entry.url %}
-    {% if primary_link == blank %}
-      {% assign primary_link = entry.links %}
-    {% endif %}
+    {% capture primary_link %}{{ '/publications/' | append: entry.key | append: '/' | relative_url }}{% endcapture %}
     <div class="title">
       {% if primary_link %}
-        <a href="{{ primary_link }}" target="_blank" rel="noopener noreferrer">{{ entry.title }}</a>
+        <a href="{{ primary_link }}">{{ entry.title }}</a>
       {% else %}
         {{ entry.title }}
       {% endif %}

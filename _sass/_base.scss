@@ -1764,3 +1764,63 @@ mjx-container[jax="CHTML"][display="true"] {
     color: var(--global-text-color);
   }
 }
+
+// Per-paper pages
+
+.paper-page {
+  .paper-abbr {
+    background-color: var(--global-theme-color);
+    color: var(--global-bg-color);
+    margin-bottom: 0.5rem;
+  }
+
+  .paper-authors {
+    font-size: 1.05rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .paper-award {
+    background-color: var(--global-theme-color);
+    color: var(--global-bg-color);
+    margin-left: 0.5rem;
+  }
+
+  .paper-links {
+    margin-bottom: 1.5rem;
+
+    a.btn {
+      color: var(--global-text-color);
+      border: 1px solid var(--global-text-color);
+      padding: 0.25rem 1rem;
+      margin-right: 0.4rem;
+      margin-bottom: 0.4rem;
+      font-size: 0.75rem;
+
+      &:hover {
+        color: var(--global-theme-color);
+        border-color: var(--global-theme-color);
+      }
+    }
+  }
+
+  .paper-preview {
+    max-width: 400px;
+    margin-bottom: 1.5rem;
+  }
+
+  .paper-abstract {
+    text-align: justify;
+  }
+
+  .paper-bibtex,
+  .paper-bibtex code {
+    white-space: pre-wrap !important;
+  }
+
+  .paper-bibtex {
+    font-size: 0.8rem;
+    background-color: var(--global-code-bg-color);
+    padding: 1rem;
+    border-radius: 0.5rem;
+  }
+}

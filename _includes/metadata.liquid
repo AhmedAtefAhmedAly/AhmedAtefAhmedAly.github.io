@@ -45,6 +45,27 @@
   <meta name="keywords" content="{% if page.keywords %}{{ page.keywords }}{% else %}{{ site.keywords }}{% endif %}">
 {% endif %}
 
+{% if page.paper and page.paper.self_author %}
+  <!-- Google Scholar (Highwire Press) citation metadata -->
+  {% assign paper = page.paper %}
+  <meta name="citation_title" content="{{ paper.title | escape }}">
+  {% for author in paper.authors %}
+    <meta name="citation_author" content="{{ author.last | escape }}, {{ author.first | escape }}">
+  {% endfor %}
+  {% if paper.year != '' %}<meta name="citation_publication_date" content="{{ paper.year }}">{% endif %}
+  {% if paper.venue != '' %}
+    {% if paper.is_conference %}
+      <meta name="citation_conference_title" content="{{ paper.venue | escape }}">
+    {% else %}
+      <meta name="citation_journal_title" content="{{ paper.venue | escape }}">
+    {% endif %}
+  {% endif %}
+  {% if paper.arxiv != '' %}<meta name="citation_arxiv_id" content="{{ paper.arxiv }}">{% endif %}
+  {% if paper.pdf_url %}<meta name="citation_pdf_url" content="{{ paper.pdf_url }}">{% endif %}
+  <meta name="citation_abstract_html_url" content="{{ page.url | prepend: site.baseurl | prepend: site.url }}">
+  {% if paper.abstract != '' %}<meta name="citation_abstract" content="{{ paper.abstract | escape }}">{% endif %}
+{% endif %}
+
 {% assign is_blog_post = false %}
 {% if page.url != '/blog/index.html' and page.url contains '/blog/' %}
   {% unless page.url contains '/tag/' or page.url contains '/category/' %}
